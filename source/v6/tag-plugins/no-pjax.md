@@ -57,4 +57,4 @@ baidu, tx, onedrive, hc, ty, aliyun, 115, jg, 360, 123, qn, github, lz
 ```
 
 如果里的主题版本不支持或有问题可查看如下文档
-{% link 原版文档::https://www.yt-blog.top/docs/vls-pandown-tags %}
+{% link 原版文档::https://blog.fgx0.cn/docs/vls-pandown-tags %}
